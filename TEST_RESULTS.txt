@@ -1,0 +1,30 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_budget_and_category (test_app.AppTests.test_budget_and_category) ... ok
+test_capture_success_and_duplicate_ignored (test_app.AppTests.test_capture_success_and_duplicate_ignored) ... ok
+test_concurrent_state_prevents_second_capture (test_app.AppTests.test_concurrent_state_prevents_second_capture) ... ok
+test_create_and_reuse (test_app.AppTests.test_create_and_reuse) ... ok
+test_create_rejects_external_approval_url (test_app.AppTests.test_create_rejects_external_approval_url) ... ok
+test_create_retry_expired (test_app.AppTests.test_create_retry_expired) ... ok
+test_create_retry_same_idempotency_key (test_app.AppTests.test_create_retry_same_idempotency_key) ... ok
+test_csrf_and_origin (test_app.AppTests.test_csrf_and_origin) ... ok
+test_headers_and_secrets (test_app.AppTests.test_headers_and_secrets) ... ok
+test_login_cookie_and_logout (test_app.AppTests.test_login_cookie_and_logout) ... ok
+test_lost_capture_response_reconcile_get_only (test_app.AppTests.test_lost_capture_response_reconcile_get_only) ... ok
+test_paypal_transport_sandbox_and_key (test_app.AppTests.test_paypal_transport_sandbox_and_key) ... ok
+test_post_capture_mismatches (test_app.AppTests.test_post_capture_mismatches) ... ok
+test_pre_capture_mismatches (test_app.AppTests.test_pre_capture_mismatches) ... ok
+test_reconcile_approved_after_uncertain_capture_does_not_retry (test_app.AppTests.test_reconcile_approved_after_uncertain_capture_does_not_retry) ... ok
+test_return_get_has_no_side_effects (test_app.AppTests.test_return_get_has_no_side_effects) ... ok
+test_session_isolation (test_app.AppTests.test_session_isolation) ... ok
+test_unapproved_no_charge_can_continue (test_app.AppTests.test_unapproved_no_charge_can_continue) ... ok
+test_unauthenticated_endpoints (test_app.AppTests.test_unauthenticated_endpoints) ... ok
+test_wrong_password_and_login_limit (test_app.AppTests.test_wrong_password_and_login_limit) ... ok
+test_wrong_token_does_not_call_paypal (test_app.AppTests.test_wrong_token_does_not_call_paypal) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.576s
+
+OK
+
+Additional checks: JavaScript syntax passed; Python compile passed; Render YAML parsed; live endpoint startup rejected; ASGI routes /, /style.css, /app.js and /health returned HTTP 200.
